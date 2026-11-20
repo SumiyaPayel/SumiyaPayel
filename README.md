@@ -1,6 +1,6 @@
 # Hi, I'm Sumaiya Payel 👋
 
-### CSE Student | Aspiring Software Developer | UI/UX Enthusiast
+### CSE Student | Aspiring Software Engineer | UI/UX Enthusiast
 
 I'm a Computer Science and Engineering student passionate about technology, design, and building useful digital experiences. I'm currently learning software development, web development, and UI/UX design through hands-on practice and real-world projects.
 
