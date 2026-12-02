@@ -1,4 +1,4 @@
-# Hi, I'm Sumaiya Payel 👋
+# Hi, I'm Sumiya Payel 👋
 
 ### CSE Student | Aspiring Software Engineer | UI/UX Enthusiast
 
